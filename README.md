@@ -36,3 +36,10 @@ Development and implementation have not started.
 - Prioritize essential MVP features.
 - Consider security and tenant data isolation from the beginning.
 - Keep the system simple, maintainable, and scalable.
+
+## Development Experiment
+
+This section is an experimental change
+created in the feature/login-redesign branch.
+
+This change has not been merged into main.
